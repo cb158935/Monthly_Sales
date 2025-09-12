@@ -79,7 +79,7 @@ double get_amount(){
 	cout << "Enter new Sales Amount: ";
 	cin >> amount;
 
-	if (cin.fail());{
+	if (cin.fail()){
 		cin.clear();
 		cin.ignore(1000, '\n');
 		throw runtime_error("Invaild double, value.");
