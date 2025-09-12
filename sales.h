@@ -8,7 +8,7 @@
 
 using namespace std;
 
-struct sale
+struct Sale
 {
 	string month = "";
 	double amount = 0;
